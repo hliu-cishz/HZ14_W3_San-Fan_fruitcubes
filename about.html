@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fruit Cubed | Meet the Team</title>
+
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <a href="index.html" class="logo" aria-label="Fruit Cubed home">
+        <img src="assets/logo.svg" alt="Fruit Cubed"> <h3>Fruit <span>Cubed</span></h3>
+    </a>
+
+    <div class="nav-links" id="navLinks">
+        <a href="about.html">About the Team</a>
+        <a href="index.html#about">Company Identity</a>
+        <a href="index.html#info">Product Information</a>
+        <a href="index.html#process">How It Works</a>
+        <a href="index.html#impact">Our Impact</a>
+
+        <div class="nav-more" id="navMore">
+            <button class="nav-more-toggle" id="navMoreToggle"
+            aria-label="More navigation" aria-expanded="false">More...</button>
+            <div class="nav-more-dropdown" id="navMoreDropdown"></div>
+        </div>
+
+        <a href="index.html#products" class="nav-button">Shop&nbsp;Now&nbsp;↗</a>
+    </div>
+
+    <div class="nav-actions">
+
+        <a href="zh/about.html" class="lang-switch" aria-label="Switch to Chinese" title="Switch to Chinese">中文</a>
+
+        <button class="cart-toggle" aria-label="Open shopping cart"
+        title="Open shopping cart"
+        aria-controls="cartDrawer" aria-expanded="false"
+        onclick="openCart()">
+            <img src="assets/shopping-cart.svg" alt="" class="cart-icon">
+            <span class="cart-count empty" id="cartCount">0</span>
+        </button>
+
+        <button class="menu-toggle" aria-label="Toggle navigation"
+        title="Toggle navigation"
+        aria-expanded="false" onclick="toggleMenu()">☰</button>
+
+    </div>
+</nav>
+
+
+<!-- TEAM GRID -->
+
+<section class="team" id="team">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="eyebrow">Our Team</span>
+            <h2>The minds behind <span class="highlight">Fruit Cubed.</span></h2>
+        </div>
+
+        <div class="team-grid">
+
+            <div class="team-member">
+                <h3 class="team-name">Ethan Sze, the Great</h3>
+                <p class="team-role">Chief Executive Officer</p>
+                <div class="team-photo">
+                    <img src="assets/people/1014950.jpg" alt="Photo of Name Placeholder">
+                </div>
+            </div>
+
+            <div class="team-member">
+                <h3 class="team-name">San-Fan Dong</h3>
+                <p class="team-role">IT Management and Web Design</p>
+                <div class="team-photo">
+                    <img src="assets/people/mycis_y10.jpg" alt="Photo of Name Placeholder">
+                </div>
+            </div>
+
+            <div class="team-member">
+                <h3 class="team-name">Sheryl Tse</h3>
+                <p class="team-role">Chief Finance Officer</p>
+                <div class="team-photo">
+                    <img src="assets/people/1017349.jpg" alt="Photo of Name Placeholder">
+                </div>
+            </div>
+
+            <div class="team-member">
+                <h3 class="team-name">Ina Duan</h3>
+                <p class="team-role">Product Design</p>
+                <div class="team-photo">
+                    <img src="assets/people/1016374.jpg" alt="Photo of Name Placeholder">
+                </div>
+            </div>
+
+            <div class="team-member">
+                <h3 class="team-name">Jamie Scott</h3>
+                <p class="team-role">Chief Marketing Officer</p>
+                <div class="team-photo">
+                    <img src="assets/people/1016439.jpg" alt="Photo of Name Placeholder">
+                </div>
+            </div>
+
+            <div class="team-member">
+                <h3 class="team-name">Jenny Zong</h3>
+                <p class="team-role">Chief Operations Officer</p>
+                <div class="team-photo">
+                    <img src="assets/people/1015241.jpg" alt="Photo of Name Placeholder">
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <a href="index.html" class="logo" aria-label="Fruit Cubed home">
+            <div class="footer-logo">
+                <img src="assets/logo.svg" alt="Fruit Cubed"> <h3>Fruit <span>Cubed</span></h3>
+            </div>
+        </a>
+
+
+        <div class="footer-links">
+            <a href="about.html">About the Team</a>
+            <a href="index.html#about">Company Identity</a>
+            <a href="index.html#info">Product Information</a>
+            <a href="index.html#process">How It Works</a>
+            <a href="index.html#products">Our Products</a>
+            <a href="index.html#impact">Our Impact</a>
+        </div>
+    </div>
+
+    <p class="copyright">
+        Fruit Cubed is a student project created for educational purposes and is not a real company or commercial entity.
+        The Kapsalon Brush display font is used under its non-commercial demo licence.
+        All content are for said school project and are not used for any commercial intent.
+        <br/>
+        All prices shown are in Chinese Yuan (CNY).
+    </p>
+</footer>
+
+
+<!-- SHOPPING CART -->
+
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+
+    <div class="cart-header">
+
+        <h2>Your cart</h2>
+
+        <button class="cart-close" aria-label="Close cart"
+        title="Close cart"
+        onclick="closeCart()">✕</button>
+
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+
+        <div class="cart-total">
+            <span>Total</span>
+            <span id="cartTotal">$0.00</span>
+        </div>
+
+        <button class="primary-button cart-checkout" disabled
+        onclick="openCheckout()">
+            Checkout →
+        </button>
+
+        <button class="cart-clear" id="cartClear" hidden
+        onclick="clearCart()">
+            Clear cart
+        </button>
+
+        <p class="cart-note">
+            Orders open at launch. No payment taken yet.
+        </p>
+
+    </div>
+
+</aside>
+
+
+<!-- BACK TO TOP -->
+
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top"
+title="Scroll to top"
+onclick="scrollToTop()">↑</button>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js?v=7"></script>
+
+</body>
+</html>

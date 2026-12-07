@@ -1,0 +1,26 @@
+{
+    "apple": {
+        "name": "Hearty Apple",
+        "price": 24,
+        "description": "An apple a day keeps the doctor away.",
+        "emoji": "🍎",
+        "image": "",
+        "className": "apple"
+    },
+    "strawberry": {
+        "name": "Strawberry Crush",
+        "price": 25.5,
+        "description": "Sweet, vibrant and berry delicious.",
+        "emoji": "🍓",
+        "image": "",
+        "className": "strawberry"
+    },
+    "citrus": {
+        "name": "Citrus Zing",
+        "price": 26,
+        "description": "Bright, zesty and bursting with citrus flavour.",
+        "emoji": "🍊",
+        "image": "",
+        "className": "citrus"
+    }
+}

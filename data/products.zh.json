@@ -1,0 +1,26 @@
+{
+    "apple": {
+        "name": "苹果风味",
+        "price": 24,
+        "description": "一天一苹果，医生远离我。",
+        "emoji": "🍎",
+        "image": "",
+        "className": "apple"
+    },
+    "strawberry": {
+        "name": "草莓风味",
+        "price": 25.5,
+        "description": "甜美鲜亮，莓香四溢。",
+        "emoji": "🍓",
+        "image": "",
+        "className": "strawberry"
+    },
+    "citrus": {
+        "name": "柑橘风味",
+        "price": 26,
+        "description": "清新酸爽，柑橘味十足。",
+        "emoji": "🍊",
+        "image": "",
+        "className": "citrus"
+    }
+}
